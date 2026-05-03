@@ -163,8 +163,8 @@ whatsapp-clone/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-username/whatsapp-clone.git
-cd whatsapp-clone
+git clone https://github.com/gangaakrishh/whatsapp-web-clone.git
+cd whatsapp-web-clone
 
 # Install backend dependencies
 cd backend && npm install
@@ -184,7 +184,7 @@ Edit `.env`:
 
 ```env
 PORT=5000
-MONGO_URI=mongodb://localhost:27017/whatsapp_clone
+MONGO_URI=mongodb://localhost:27017/whatsapp-web-clone
 JWT_SECRET=string
 JWT_EXPIRES_IN=7d
 CLIENT_URL=http://localhost:3000
